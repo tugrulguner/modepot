@@ -2,23 +2,23 @@
   {
     "name": "dexpot",
     "repository": "https://github.com/tugrulguner/dexpot",
-    "commit": "562c1509d32a644baeb213ac85d6df00d6cfed7d",
-    "checkedAt": "2026-11-28T13:33:57.669Z",
-    "commitUrl": "https://github.com/tugrulguner/dexpot/commit/562c1509d32a644baeb213ac85d6df00d6cfed7d",
+    "commit": "339acdf54293692bc805af223fc0e67fc4344491",
+    "checkedAt": "2026-12-09T01:45:39.307Z",
+    "commitUrl": "https://github.com/tugrulguner/dexpot/commit/339acdf54293692bc805af223fc0e67fc4344491",
     "readme": {
-      "url": "https://github.com/tugrulguner/dexpot/blob/562c1509d32a644baeb213ac85d6df00d6cfed7d/README.md",
-      "sha256": "b29ea5ef2e37f09a38e836f79452c659f895ec12dcefaf3b4ec78b531a4e91cf"
+      "url": "https://github.com/tugrulguner/dexpot/blob/339acdf54293692bc805af223fc0e67fc4344491/README.md",
+      "sha256": "a4bed5e8484d5de12e6327ee48e03a72dc8c9b5bab781f863892bc1c6071d5f2"
     },
     "roadmap": {
       "status": "available",
-      "url": "https://github.com/tugrulguner/dexpot/blob/562c1509d32a644baeb213ac85d6df00d6cfed7d/ROADMAP.md",
-      "sha256": "f64e02adf9689b802718edffa4a16377f3e5e714565529957ef452b06b296de8"
+      "url": "https://github.com/tugrulguner/dexpot/blob/339acdf54293692bc805af223fc0e67fc4344491/ROADMAP.md",
+      "sha256": "66792d68685263534ec2503fe63e7f126626bb46fbc1ad83ba563a3519730ad5"
     },
     "latestRelease": {
-      "tag": "v0.11.0",
-      "name": "v0.11.0",
-      "url": "https://github.com/tugrulguner/dexpot/releases/tag/v0.11.0",
-      "publishedAt": "2026-11-27T23:25:24Z"
+      "tag": "v0.11.1",
+      "name": "v0.11.1",
+      "url": "https://github.com/tugrulguner/dexpot/releases/tag/v0.11.1",
+      "publishedAt": "2026-12-07T02:26:41Z"
     }
   },
   {
