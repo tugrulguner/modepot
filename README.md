@@ -31,14 +31,14 @@ These projects are the beginning, not the boundary. ModePot is an open-source fa
 <!-- project-snapshots:start -->
 ## Project source snapshots
 
-GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-21–2026-12-09). These are reviewed snapshots, not a continuously live feed.
+GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-21–2026-12-10). These are reviewed snapshots, not a continuously live feed.
 The existing scheduled source-sync workflow proposes refreshes for review; changes are not automatically merged.
 
 | Project | Source snapshot | Latest recorded release | Checked (UTC) |
 | --- | --- | --- | --- |
 | dexpot | [339acdf](https://github.com/tugrulguner/dexpot/commit/339acdf54293692bc805af223fc0e67fc4344491) | [v0.11.1](https://github.com/tugrulguner/dexpot/releases/tag/v0.11.1) | 2026-12-09 |
 | intpot | [f6ec26a](https://github.com/tugrulguner/intpot/commit/f6ec26afc60011d41209cd705636f60e881d492f) | [v0.16.0](https://github.com/tugrulguner/intpot/releases/tag/v0.16.0) | 2026-10-29 |
-| summonpot | [2373813](https://github.com/tugrulguner/summonpot/commit/23738139b4718a8f15c8700b2e69b37912f29ca0) | [v0.14.0](https://github.com/tugrulguner/summonpot/releases/tag/v0.14.0) | 2026-11-06 |
+| summonpot | [cd9f7bb](https://github.com/tugrulguner/summonpot/commit/cd9f7bb8efa961e8badd033c76a773c2bc833bdc) | [v0.17.0](https://github.com/tugrulguner/summonpot/releases/tag/v0.17.0) | 2026-12-10 |
 | lifepot | [640404b](https://github.com/tugrulguner/lifepot/commit/640404b138c409baf25b1cc4fcce0552090979b9) | [v0.11.0](https://github.com/tugrulguner/lifepot/releases/tag/v0.11.0) | 2026-11-06 |
 | refpot | [3294ce3](https://github.com/tugrulguner/refpot/commit/3294ce39f0e5630c660fad2e5a1e3977bf52a17f) | [v0.1.1](https://github.com/tugrulguner/refpot/releases/tag/v0.1.1) | 2026-10-21 |
 | utilitypot | [015f1da](https://github.com/tugrulguner/utilitypot/commit/015f1da1ba5cf1aec98f792bca04f75398db12ba) | No release recorded | 2026-10-29 |
