@@ -55,8 +55,10 @@ ModePot umbrella source and documentation are released under the [MIT License](L
 
 ## Development
 
+Use Node.js 22.23.4 or later, as required by Astro.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
