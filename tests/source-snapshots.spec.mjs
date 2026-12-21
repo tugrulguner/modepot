@@ -13,6 +13,14 @@ for (const width of [1280, 390]) {
     const text = await agent.text();
     for (const record of records) {
       const card = page.locator(`article#${record.name}`);
+      if (record.name === 'refpot') {
+        const description = card.locator('.product-description');
+        await expect(description).toContainText('SQL preview');
+        await expect(description).toContainText('maintained views');
+        await expect(description).toContainText('ORM remains planned');
+        await expect(card).not.toContainText('SQL and ORM remain planned');
+        await expect(card.locator('a[href="https://refpot.modepot.io/package/"]')).toBeVisible();
+      }
       const link = card.getByRole('link', { name: /^Source snapshot/ });
       await expect(link).toHaveAttribute('href', record.commitUrl);
       await expect(link).toBeVisible();
