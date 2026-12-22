@@ -31,12 +31,12 @@ These projects are the beginning, not the boundary. ModePot is an open-source fa
 <!-- project-snapshots:start -->
 ## Project source snapshots
 
-GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-29–2026-12-21). These are reviewed snapshots, not a continuously live feed.
+GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-29–2026-12-22). These are reviewed snapshots, not a continuously live feed.
 The existing scheduled source-sync workflow proposes refreshes for review; changes are not automatically merged.
 
 | Project | Source snapshot | Latest recorded release | Checked (UTC) |
 | --- | --- | --- | --- |
-| dexpot | [339acdf](https://github.com/tugrulguner/dexpot/commit/339acdf54293692bc805af223fc0e67fc4344491) | [v0.11.1](https://github.com/tugrulguner/dexpot/releases/tag/v0.11.1) | 2026-12-09 |
+| dexpot | [3fc1b45](https://github.com/tugrulguner/dexpot/commit/3fc1b457044df4b464af80a247dd2e5fc87eeec1) | [v0.11.2](https://github.com/tugrulguner/dexpot/releases/tag/v0.11.2) | 2026-12-22 |
 | intpot | [f6ec26a](https://github.com/tugrulguner/intpot/commit/f6ec26afc60011d41209cd705636f60e881d492f) | [v0.16.0](https://github.com/tugrulguner/intpot/releases/tag/v0.16.0) | 2026-10-29 |
 | summonpot | [8ce08a7](https://github.com/tugrulguner/summonpot/commit/8ce08a7b4e229bf0c7562151bd2a59a6a95e5396) | [v0.19.0](https://github.com/tugrulguner/summonpot/releases/tag/v0.19.0) | 2026-12-18 |
 | lifepot | [640404b](https://github.com/tugrulguner/lifepot/commit/640404b138c409baf25b1cc4fcce0552090979b9) | [v0.11.0](https://github.com/tugrulguner/lifepot/releases/tag/v0.11.0) | 2026-11-06 |
