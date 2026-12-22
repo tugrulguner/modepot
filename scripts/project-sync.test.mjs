@@ -23,7 +23,10 @@ for (const [name, quickstart, site] of [
   assert.ok(block.indexOf(`](${quickstart})`) < block.indexOf(`](${site})`), `${name} learning route precedes project site link`);
 }
 assert.doesNotMatch(projectIntro, /^\| Project \|/m, 'README project list must not use the mobile-hostile 5-column table');
-assert.match(projectIntro, /SQL and ORM remain planned/);
+const refpotIntro = projectIntro.split('**RefPot**')[1].split('\n- **')[0];
+assert.match(refpotIntro, /SQL preview/);
+assert.match(refpotIntro, /ORM remains planned/);
+assert.doesNotMatch(refpotIntro, /SQL and ORM|v0\.1\.1/);
 assert.match(projectIntro, /Repository-readiness is experimental/);
 assert.match(readmeText, /MIT License/);
 const licenseText = await readFile(new URL('../LICENSE', import.meta.url), 'utf8');

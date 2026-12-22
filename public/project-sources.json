@@ -90,23 +90,23 @@
   {
     "name": "refpot",
     "repository": "https://github.com/tugrulguner/refpot",
-    "commit": "3294ce39f0e5630c660fad2e5a1e3977bf52a17f",
-    "checkedAt": "2026-10-21T23:55:36.963Z",
-    "commitUrl": "https://github.com/tugrulguner/refpot/commit/3294ce39f0e5630c660fad2e5a1e3977bf52a17f",
+    "commit": "729056516202596605b921408c979cf83ce31cce",
+    "checkedAt": "2026-12-21T21:18:47.172Z",
+    "commitUrl": "https://github.com/tugrulguner/refpot/commit/729056516202596605b921408c979cf83ce31cce",
     "readme": {
-      "url": "https://github.com/tugrulguner/refpot/blob/3294ce39f0e5630c660fad2e5a1e3977bf52a17f/README.md",
-      "sha256": "3ba385bab828c53ca9f9f57b3e1d842651a549bbac01fc84724fbf235add12af"
+      "url": "https://github.com/tugrulguner/refpot/blob/729056516202596605b921408c979cf83ce31cce/README.md",
+      "sha256": "6f6f44d695a5557ee1dd8dde454d29b9089235cf266bf035c9ccd2c6a2f4022a"
     },
     "roadmap": {
       "status": "available",
-      "url": "https://github.com/tugrulguner/refpot/blob/3294ce39f0e5630c660fad2e5a1e3977bf52a17f/ROADMAP.md",
-      "sha256": "bde8911c1fa175ee9e51a3d75ec384e80c01b90adc17cf089bf3c126229b3241"
+      "url": "https://github.com/tugrulguner/refpot/blob/729056516202596605b921408c979cf83ce31cce/ROADMAP.md",
+      "sha256": "0c7cff2ae1d03a129a2a78ee5793587d04c69b08d02c24715d67ccd3cd1a841b"
     },
     "latestRelease": {
-      "tag": "v0.1.1",
-      "name": "v0.1.1",
-      "url": "https://github.com/tugrulguner/refpot/releases/tag/v0.1.1",
-      "publishedAt": "2026-10-12T17:32:11Z"
+      "tag": "v0.1.3",
+      "name": "v0.1.3",
+      "url": "https://github.com/tugrulguner/refpot/releases/tag/v0.1.3",
+      "publishedAt": "2026-12-18T20:55:35Z"
     }
   },
   {

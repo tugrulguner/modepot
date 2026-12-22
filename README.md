@@ -22,7 +22,7 @@ Start with a project's quickstart or site; each project owns its source and lear
 - **Intpot** — Typed Python tools served as a CLI, HTTP API, or MCP server, with interface conversion. [Quickstart](https://intpot.modepot.io/quickstart/) · [Site](https://intpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/intpot)
 - **Summonpot** — Typed endpoints joining deterministic operations with bounded agent-owned decisions. [Quick start](https://summonpot.modepot.io/quick-start/) · [Site](https://summonpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/summonpot)
 - **LifePot** — Artificial-life worlds where agent proposals become validated, replayable simulation rules. [Play](https://lifepot.modepot.io/play) · [Simulation contract](https://github.com/tugrulguner/lifepot/blob/main/docs/simulation-contract.md) · [Site](https://lifepot.modepot.io/) · [GitHub](https://github.com/tugrulguner/lifepot)
-- **RefPot** — publicly released experimental alpha (v0.1.1): native C++ engine and a small Python API for fixed-schema CRUD and explicit transactions. SQL and ORM remain planned; qualification is limited, with no broad performance or production-durability claim. [Quick start](https://refpot.modepot.io/package/) · [Site](https://refpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/refpot)
+- **RefPot** — experimental alpha. A native C++ engine for fixed-schema CRUD and explicit transactions in Python. The separate SQL preview supports maintained views and optional experimental persistence. ORM remains planned. RefPot makes no broad performance or production-durability claim. [Quick start](https://refpot.modepot.io/package/) · [SQL preview](https://refpot.modepot.io/reference/sql-preview/) · [Site](https://refpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/refpot)
 - **UtilityPot** — Eleven focused browser tools: eight browser-local and three AI-assisted. Includes screenshot-to-spreadsheet OCR, manual screenshot redaction and keyed CSV/XLSX comparison; one fixed workflow per tool. Inspect results before copying or downloading. [README](https://github.com/tugrulguner/utilitypot/blob/main/README.md) · [Site](https://utilitypot.modepot.io/) · [GitHub](https://github.com/tugrulguner/utilitypot)
 - **SkillPot** — In development; published v0.4.1 collection has ten skills (seven pinned ModePot project/contributor packages). Repository-readiness is experimental; broad usefulness evaluation is not established. [Quickstart](https://skillpot.modepot.io/quickstart/) · [v0.4.1 release/setup](https://github.com/tugrulguner/skillpot/releases/tag/v0.4.1) · [Site](https://skillpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/skillpot)
 
@@ -31,7 +31,7 @@ These projects are the beginning, not the boundary. ModePot is an open-source fa
 <!-- project-snapshots:start -->
 ## Project source snapshots
 
-GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-21–2026-12-18). These are reviewed snapshots, not a continuously live feed.
+GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-29–2026-12-21). These are reviewed snapshots, not a continuously live feed.
 The existing scheduled source-sync workflow proposes refreshes for review; changes are not automatically merged.
 
 | Project | Source snapshot | Latest recorded release | Checked (UTC) |
@@ -40,7 +40,7 @@ The existing scheduled source-sync workflow proposes refreshes for review; chang
 | intpot | [f6ec26a](https://github.com/tugrulguner/intpot/commit/f6ec26afc60011d41209cd705636f60e881d492f) | [v0.16.0](https://github.com/tugrulguner/intpot/releases/tag/v0.16.0) | 2026-10-29 |
 | summonpot | [8ce08a7](https://github.com/tugrulguner/summonpot/commit/8ce08a7b4e229bf0c7562151bd2a59a6a95e5396) | [v0.19.0](https://github.com/tugrulguner/summonpot/releases/tag/v0.19.0) | 2026-12-18 |
 | lifepot | [640404b](https://github.com/tugrulguner/lifepot/commit/640404b138c409baf25b1cc4fcce0552090979b9) | [v0.11.0](https://github.com/tugrulguner/lifepot/releases/tag/v0.11.0) | 2026-11-06 |
-| refpot | [3294ce3](https://github.com/tugrulguner/refpot/commit/3294ce39f0e5630c660fad2e5a1e3977bf52a17f) | [v0.1.1](https://github.com/tugrulguner/refpot/releases/tag/v0.1.1) | 2026-10-21 |
+| refpot | [7290565](https://github.com/tugrulguner/refpot/commit/729056516202596605b921408c979cf83ce31cce) | [v0.1.3](https://github.com/tugrulguner/refpot/releases/tag/v0.1.3) | 2026-12-21 |
 | utilitypot | [015f1da](https://github.com/tugrulguner/utilitypot/commit/015f1da1ba5cf1aec98f792bca04f75398db12ba) | No release recorded | 2026-10-29 |
 | skillpot | [79284b3](https://github.com/tugrulguner/skillpot/commit/79284b3faa928dc556a9032aa9dbeb059b4ee915) | [v0.4.1](https://github.com/tugrulguner/skillpot/releases/tag/v0.4.1) | 2026-11-06 |
 <!-- project-snapshots:end -->

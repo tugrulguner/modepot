@@ -163,34 +163,37 @@ if (llms.includes("RefPot's license and distribution policy remain undecided") |
   failures.push('llms.txt: RefPot MIT license must not remain labeled undecided');
 }
 const refpotMetadata = projects.find(({ name }) => name === 'refpot');
-const refpotRelease = {
-  tag: 'v0.1.1',
-  url: 'https://github.com/tugrulguner/refpot/releases/tag/v0.1.1',
-  publishedAt: '2026-10-12T17:32:11Z',
-};
-if (!refpotMetadata?.latestRelease || refpotMetadata.latestRelease.url !== `https://github.com/tugrulguner/refpot/releases/tag/${refpotMetadata.latestRelease.tag}` || !Number.isFinite(Date.parse(refpotMetadata.latestRelease.publishedAt))) {
-  failures.push('RefPot source metadata must identify a valid published release, without freezing future refreshes to the historical v0.1.1 evidence');
+const refpotRelease = refpotMetadata?.latestRelease;
+if (!refpotRelease || !/^v\d+\.\d+\.\d+$/.test(refpotRelease.tag) || /^v0\.(?:0\.\d+|1\.[012])$/.test(refpotRelease.tag) || refpotRelease.url !== `https://github.com/tugrulguner/refpot/releases/tag/${refpotRelease.tag}` || !Number.isFinite(Date.parse(refpotRelease.publishedAt))) {
+  failures.push('RefPot source metadata must identify v0.1.3 or a later published release');
 }
 const refpotCommit = refpotMetadata?.commit ?? '';
 if (!/^[a-f0-9]{40}$/.test(refpotCommit) || refpotMetadata.commitUrl !== `https://github.com/tugrulguner/refpot/commit/${refpotCommit}` || refpotMetadata.readme.url !== `https://github.com/tugrulguner/refpot/blob/${refpotCommit}/README.md` || refpotMetadata.roadmap.url !== `https://github.com/tugrulguner/refpot/blob/${refpotCommit}/ROADMAP.md`) {
   failures.push('RefPot source provenance must use consistent, valid current-commit anchors');
 }
+if (!llms.includes('`refpot.sql.Database` preview has shipped since v0.1.2')) failures.push('llms.txt: preserve the SQL preview availability boundary');
 const refpotFacts = [
-  'publicly released experimental alpha', 'v0.1.1', 'native C++',
-  'fixed-schema CRUD', 'explicit transactions', 'SQL and ORM remain planned',
+  'experimental alpha', 'native C++', 'fixed-schema CRUD', 'explicit transactions',
+  'separate SQL preview', 'maintained views', 'optional experimental persistence', 'ORM remains planned',
   'no broad performance', 'production-durability claim',
 ];
-for (const [surface, content] of [['README.md', readme], ['llms.txt', llms], ['index.html', html]]) {
-  for (const fact of refpotFacts) if (!content.includes(fact)) failures.push(`${surface}: RefPot must preserve verified alpha fact “${fact}”`);
-}
 const refpotStart = html.indexOf('id="refpot"');
 const refpotEnd = html.indexOf('</article>', refpotStart);
 const refpotCard = refpotStart >= 0 && refpotEnd >= 0 ? html.slice(refpotStart, refpotEnd) : '';
+const refpotSummary = (text) => text.split('\n').find(line => line.startsWith('- **RefPot**') || line.startsWith('- [RefPot](')) ?? '';
+for (const [surface, content] of [['README.md', refpotSummary(readme)], ['llms.txt', refpotSummary(llms)], ['index.html', refpotCard]]) {
+  for (const fact of refpotFacts) if (!content.includes(fact)) failures.push(`${surface}: RefPot must preserve verified alpha fact “${fact}”`);
+}
 if (readme.includes('No engine or package is released') || readme.includes('not an installable engine') || llms.includes('there is no installable package') || refpotCard.includes('No published release yet')) {
   failures.push('RefPot summary must not retain obsolete unreleased/no-package claims');
 }
-if (!readme.includes('https://refpot.modepot.io/package/') || !readme.includes(refpotRelease.url) || !llms.includes(refpotRelease.url)) {
-  failures.push('RefPot quick start and v0.1.1 release evidence must be linked in human- and agent-readable summaries');
+for (const text of [readme, llms]) {
+  if (!text.includes('https://refpot.modepot.io/package/') || !text.includes('https://refpot.modepot.io/reference/sql-preview/') || !refpotRelease || !text.includes(`[${refpotRelease.tag}](${refpotRelease.url})`)) {
+    failures.push('RefPot quick start, SQL preview and recorded release must be linked for people and agents');
+  }
+  if (text.split('\n').some(line => /refpot/i.test(line) && /v0\.1\.1\b|SQL and ORM (?:remain|are) planned|direct SQL and ORM surfaces are planned|2×-over-SQLite/.test(line))) {
+    failures.push('Remove stale RefPot release, SQL or benchmark claims');
+  }
 }
 
 for (const product of projectNames) {
