@@ -46,23 +46,23 @@
   {
     "name": "summonpot",
     "repository": "https://github.com/tugrulguner/summonpot",
-    "commit": "6a861ea8a5fe66b5bd9261040f4de7fc1546b6da",
-    "checkedAt": "2026-12-22T21:48:16.612Z",
-    "commitUrl": "https://github.com/tugrulguner/summonpot/commit/6a861ea8a5fe66b5bd9261040f4de7fc1546b6da",
+    "commit": "7fb1a8c2147e8f63e968a0b95bdb5a3b45062fd2",
+    "checkedAt": "2026-12-24T23:19:11.861Z",
+    "commitUrl": "https://github.com/tugrulguner/summonpot/commit/7fb1a8c2147e8f63e968a0b95bdb5a3b45062fd2",
     "readme": {
-      "url": "https://github.com/tugrulguner/summonpot/blob/6a861ea8a5fe66b5bd9261040f4de7fc1546b6da/README.md",
-      "sha256": "dd716ec3ac155fbe7dd614456c58ec86d785954f91f13304f64d876caa3ab568"
+      "url": "https://github.com/tugrulguner/summonpot/blob/7fb1a8c2147e8f63e968a0b95bdb5a3b45062fd2/README.md",
+      "sha256": "fc35420e59fca4850eeb61043da15db0889d2dea5071a97b756f89014af766b6"
     },
     "roadmap": {
       "status": "available",
-      "url": "https://github.com/tugrulguner/summonpot/blob/6a861ea8a5fe66b5bd9261040f4de7fc1546b6da/ROADMAP.md",
-      "sha256": "dd165d48493aa0b1b5cbab25fb0fc601a527a5085262b20c33df80b582605c80"
+      "url": "https://github.com/tugrulguner/summonpot/blob/7fb1a8c2147e8f63e968a0b95bdb5a3b45062fd2/ROADMAP.md",
+      "sha256": "67fd1d2d4ea6ba17531eaf44a81f4e07d494013263870ea86e1223bd9cfcc291"
     },
     "latestRelease": {
-      "tag": "v0.20.0",
-      "name": "v0.20.0",
-      "url": "https://github.com/tugrulguner/summonpot/releases/tag/v0.20.0",
-      "publishedAt": "2026-12-22T21:46:32Z"
+      "tag": "v0.21.0",
+      "name": "v0.21.0",
+      "url": "https://github.com/tugrulguner/summonpot/releases/tag/v0.21.0",
+      "publishedAt": "2026-12-24T17:19:10Z"
     }
   },
   {
