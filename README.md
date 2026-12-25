@@ -24,14 +24,14 @@ Start with a project's quickstart or site; each project owns its source and lear
 - **LifePot** — Artificial-life worlds where agent proposals become validated, replayable simulation rules. [Play](https://lifepot.modepot.io/play) · [Simulation contract](https://github.com/tugrulguner/lifepot/blob/main/docs/simulation-contract.md) · [Site](https://lifepot.modepot.io/) · [GitHub](https://github.com/tugrulguner/lifepot)
 - **RefPot** — experimental alpha. A native C++ engine for fixed-schema CRUD and explicit transactions in Python. The separate SQL preview supports maintained views and optional experimental persistence. ORM remains planned. RefPot makes no broad performance or production-durability claim. [Quick start](https://refpot.modepot.io/package/) · [SQL preview](https://refpot.modepot.io/reference/sql-preview/) · [Site](https://refpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/refpot)
 - **UtilityPot** — Eleven focused browser tools: eight browser-local and three AI-assisted. Includes screenshot-to-spreadsheet OCR, manual screenshot redaction and keyed CSV/XLSX comparison; one fixed workflow per tool. Inspect results before copying or downloading. [README](https://github.com/tugrulguner/utilitypot/blob/main/README.md) · [Site](https://utilitypot.modepot.io/) · [GitHub](https://github.com/tugrulguner/utilitypot)
-- **SkillPot** — In development; published v0.4.1 collection has ten skills (seven pinned ModePot project/contributor packages). Repository-readiness is experimental; broad usefulness evaluation is not established. [Quickstart](https://skillpot.modepot.io/quickstart/) · [v0.4.1 release/setup](https://github.com/tugrulguner/skillpot/releases/tag/v0.4.1) · [Site](https://skillpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/skillpot)
+- **SkillPot** — In development; published v0.7.0 collection has 21 skills, including seven pinned ModePot project/contributor packages. Repository-readiness remains experimental; broad repeated usefulness evaluation is not established. [Quickstart](https://skillpot.modepot.io/quickstart/) · [v0.7.0 release/setup](https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0) · [Site](https://skillpot.modepot.io/) · [GitHub](https://github.com/tugrulguner/skillpot)
 
 These projects are the beginning, not the boundary. ModePot is an open-source family and community; [join the community on Discord](https://discord.gg/u3AANZr6RG) to discuss the work and get involved.
 
 <!-- project-snapshots:start -->
 ## Project source snapshots
 
-GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-29–2026-12-22). These are reviewed snapshots, not a continuously live feed.
+GitHub source and release metadata were checked on the dates shown for each project (current snapshot range: 2026-10-29–2026-12-24). These are reviewed snapshots, not a continuously live feed.
 The existing scheduled source-sync workflow proposes refreshes for review; changes are not automatically merged.
 
 | Project | Source snapshot | Latest recorded release | Checked (UTC) |
@@ -42,7 +42,7 @@ The existing scheduled source-sync workflow proposes refreshes for review; chang
 | lifepot | [640404b](https://github.com/tugrulguner/lifepot/commit/640404b138c409baf25b1cc4fcce0552090979b9) | [v0.11.0](https://github.com/tugrulguner/lifepot/releases/tag/v0.11.0) | 2026-11-06 |
 | refpot | [7290565](https://github.com/tugrulguner/refpot/commit/729056516202596605b921408c979cf83ce31cce) | [v0.1.3](https://github.com/tugrulguner/refpot/releases/tag/v0.1.3) | 2026-12-21 |
 | utilitypot | [015f1da](https://github.com/tugrulguner/utilitypot/commit/015f1da1ba5cf1aec98f792bca04f75398db12ba) | No release recorded | 2026-10-29 |
-| skillpot | [79284b3](https://github.com/tugrulguner/skillpot/commit/79284b3faa928dc556a9032aa9dbeb059b4ee915) | [v0.4.1](https://github.com/tugrulguner/skillpot/releases/tag/v0.4.1) | 2026-11-06 |
+| skillpot | [fcdb87a](https://github.com/tugrulguner/skillpot/commit/fcdb87aaf70e30eea46180f10a56d8327b2fd540) | [v0.7.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0) | 2026-12-24 |
 <!-- project-snapshots:end -->
 
 ## Releases and changelogs
