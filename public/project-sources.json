@@ -129,23 +129,23 @@
   {
     "name": "skillpot",
     "repository": "https://github.com/tugrulguner/skillpot",
-    "commit": "fcdb87aaf70e30eea46180f10a56d8327b2fd540",
-    "checkedAt": "2026-12-24T23:28:16.509Z",
-    "commitUrl": "https://github.com/tugrulguner/skillpot/commit/fcdb87aaf70e30eea46180f10a56d8327b2fd540",
+    "commit": "df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4",
+    "checkedAt": "2026-12-29T01:00:04.000Z",
+    "commitUrl": "https://github.com/tugrulguner/skillpot/commit/df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4",
     "readme": {
-      "url": "https://github.com/tugrulguner/skillpot/blob/fcdb87aaf70e30eea46180f10a56d8327b2fd540/README.md",
-      "sha256": "66f2fe2c6a65a1eb81ba6718120fba61725ad03ca8818dc315a05cf287faa71a"
+      "url": "https://github.com/tugrulguner/skillpot/blob/df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4/README.md",
+      "sha256": "8b67b3780663e71f8b6984dcf6d9704253322488ca330ef2d6b4ff8e611bd2ee"
     },
     "roadmap": {
       "status": "available",
-      "url": "https://github.com/tugrulguner/skillpot/blob/fcdb87aaf70e30eea46180f10a56d8327b2fd540/ROADMAP.md",
-      "sha256": "93711801b670120d9a2df644842a9088bb570049efc8fcd030950ba786bed965"
+      "url": "https://github.com/tugrulguner/skillpot/blob/df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4/ROADMAP.md",
+      "sha256": "287cb38ddd03a159fa55def39a3216df7a575aaf1c630dd00f5a504e77c13dd6"
     },
     "latestRelease": {
-      "tag": "v0.7.0",
-      "name": "SkillPot v0.7.0",
-      "url": "https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0",
-      "publishedAt": "2026-12-10T13:26:29Z"
+      "tag": "v0.8.0",
+      "name": "SkillPot v0.8.0 — 24 portable agent skills",
+      "url": "https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0",
+      "publishedAt": "2026-12-29T01:00:04Z"
     }
   }
 ]
