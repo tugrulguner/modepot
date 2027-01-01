@@ -9,7 +9,9 @@ test('SkillPot is discoverable with canonical art and current collection status'
     await card.scrollIntoViewIfNeeded();
     await expect(card).toContainText('In development');
     await expect(card).toContainText('v0.9.0 collection published');
-    await expect(card).toContainText('published v0.9.0 collection has 27 skills');
+    await expect(card).not.toContainText('v0.3.0 collection published');
+    await expect(card).not.toContainText('v0.8.0 collection published');
+    await expect(card).toContainText('published v0.9.0 collection has 27 skills and 217 bundle files');
     await expect(card).toContainText('seven pinned ModePot project/contributor packages');
     await expect(card).toContainText('Repository-readiness remains experimental');
     await expect(card).toContainText('broad repeated usefulness evaluation is not established');
